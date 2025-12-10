@@ -1,0 +1,44 @@
+
+.top_number_selector{
+    display: flex;
+    flex-direction: column;
+    
+}
+.top_number_selector p{
+    color: red;
+    margin-bottom: 5px;
+}
+
+.number_select{
+    display: flex;
+
+    gap: 24px;
+    cursor: pointer;
+}
+
+.Number_Selector_div{
+    border: 1px solid black;
+    width: 62px;
+    height: 62px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.Number_Selector_div1{
+     border: 1px solid black;
+    width: 62px;
+    height: 62px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+
+.number_selector_para{
+    font-weight: bold;
+    display: flex;
+    justify-content: end;
+    margin-top: 10px;
+}
